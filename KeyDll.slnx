@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="KeyDll.vcxproj" Id="b39fe195-3eef-42a4-aa13-dc9b678cba58" />
+</Solution>
