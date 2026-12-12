@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="postdll.vcxproj" Id="51b2af2f-5f56-4c49-a73b-323d5205f080" />
+</Solution>
